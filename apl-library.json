@@ -1,0 +1,20 @@
+{
+  "name": "pyicloud",
+  "package": "pyicloud",
+  "version": "1.0.0",
+  "title": "مكتبة pyicloud للغة APL",
+  "description": "مكتبة pyicloud للغة APL. كلمات عربية للغة APL تلف حزمة pyicloud.",
+  "entry": "pyicloud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyicloud"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyicloud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyicloud"
+}
